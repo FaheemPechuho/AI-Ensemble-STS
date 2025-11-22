@@ -46,7 +46,7 @@ voice_assistant/
 1. 📥 **Clone the repository**
 
 ```shell
-   git clone https://github.com/PromtEngineer/Verbi.git
+   git clone https://github.com/FaheemPechuho/AI-Ensemble-STS
    cd Verbi
 ```
 2. 🐍 **Set up a virtual environment**
